@@ -186,6 +186,17 @@ ART = {
 <path class="k" d="M150 26c8-8 20-8 26 0"/>
 <text class="t" x="168" y="18">?!</text>
 """,
+    "cards": """
+<rect class="o p" x="58" y="44" width="70" height="84" rx="6" transform="rotate(-8 93 86)"/>
+<rect class="c o" x="86" y="36" width="70" height="84" rx="6"/>
+<path class="k" d="M96 52h48M96 64h36M96 76h44"/>
+<rect class="g o" x="96" y="88" width="30" height="12" rx="2"/>
+<rect class="o p" x="164" y="58" width="34" height="44" rx="5"/>
+<path class="o dash" d="M156 78h8"/>
+<path class="k" d="M172 70h18M172 80h12M172 90h16"/>
+<text class="t" x="181" y="124" text-anchor="middle">.md</text>
+<text class="t" x="70" y="34" text-anchor="middle">R0–R7</text>
+""",
     "scale": """
 <path class="o" d="M120 32v84M90 124h60M66 48h108"/>
 <circle class="g o" cx="120" cy="40" r="7"/>
