@@ -206,6 +206,18 @@ ART = {
 <text class="t" x="66" y="76" text-anchor="middle">A</text>
 <text class="t" x="174" y="70" text-anchor="middle">B</text>
 """,
+    "plugin": """
+<rect class="o p" x="34" y="46" width="44" height="58" rx="5"/>
+<path class="k" d="M42 60h28M42 70h22M42 80h26M42 90h18"/>
+<path class="o" d="M84 75h14M94 70l5 5-5 5"/>
+<path class="c o" d="M120 40l20 12v24l-20 12-20-12V52z"/>
+<path class="o" d="M120 40v48M100 52l20 12 20-12"/>
+<path class="o" d="M146 75h14M156 70l5 5-5 5"/>
+<rect class="o p" x="166" y="46" width="44" height="58" rx="5"/>
+<path class="g o" d="M174 62l5 5 10-10"/>
+<path class="k" d="M174 80h28M174 90h20"/>
+<text class="t" x="120" y="112" text-anchor="middle">R1 → R2</text>
+""",
 }
 
 
